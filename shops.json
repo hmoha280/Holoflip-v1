@@ -1,0 +1,126 @@
+{
+  "note": "Liste de départ constituée à partir de pages publiques (décembre 2026). 'verify: true' = gamme ou site exact à confirmer. Ajoute tes propres boutiques ici : 'domain' sert aux recherches ciblées (site:domaine), 'url' au bouton d'ouverture.",
+  "shops": [
+    {
+      "name": "Cardmarket",
+      "kind": "marche",
+      "region": "Toute la Belgique",
+      "city": null,
+      "domain": "cardmarket.com",
+      "url": "https://www.cardmarket.com/fr",
+      "games": [
+        "pk",
+        "rb"
+      ],
+      "note": "La référence des prix européens (c'est la source des prix du site). Beaucoup de vendeurs belges : filtre « pays du vendeur » sur Belgique pour limiter les frais de port."
+    },
+    {
+      "name": "TCGRadar — stock Belgique",
+      "kind": "outil",
+      "region": "Toute la Belgique",
+      "domain": "tcgradar.eu",
+      "url": "https://tcgradar.eu/guides/pokemon-tcg-belgium",
+      "games": [
+        "pk"
+      ],
+      "note": "Suit en continu le stock de produits scellés Pokémon dans une vingtaine de détaillants belges. Utile pour repérer les restocks avant revente."
+    },
+    {
+      "name": "Play-In",
+      "kind": "chaine",
+      "region": "Toute la Belgique",
+      "city": "Plusieurs magasins",
+      "domain": "play-in.com",
+      "url": "https://www.play-in.com/fr",
+      "games": [
+        "pk",
+        "rb"
+      ],
+      "note": "Chaîne belge de boutiques de jeux avec boutique en ligne. Gamme Riftbound listée sur le site, tournois organisés en magasin.",
+      "verify": true
+    },
+    {
+      "name": "Smyths Toys Belgique",
+      "kind": "chaine",
+      "region": "Toute la Belgique",
+      "domain": "smythstoys.com",
+      "url": "https://www.smythstoys.com/be/fr-be",
+      "games": [
+        "pk",
+        "rb"
+      ],
+      "note": "Boosters Riftbound Origins référencés sur le site Smyths ; bon plan pour le scellé au prix public.",
+      "verify": true
+    },
+    {
+      "name": "MediaMarkt Belgique",
+      "kind": "chaine",
+      "region": "Toute la Belgique",
+      "domain": "mediamarkt.be",
+      "url": "https://www.mediamarkt.be/nl/content/entertainment-mobility/pokemon-kaarten",
+      "games": [
+        "pk"
+      ],
+      "note": "Rayon cartes Pokémon (boosters, ETB, coffrets) en ligne et en magasin."
+    },
+    {
+      "name": "MAVAPOKÉMON",
+      "kind": "boutique",
+      "region": "Bruxelles",
+      "city": "Bruxelles (Rue de Flandre 15, 1000)",
+      "domain": null,
+      "games": [
+        "pk"
+      ],
+      "note": "Boutique Pokémon du centre de Bruxelles : vente, rachat de cartes et tournois."
+    },
+    {
+      "name": "Le Coin des Barons",
+      "kind": "boutique",
+      "region": null,
+      "city": "Boutiques en Belgique et en France",
+      "domain": null,
+      "games": [
+        "pk",
+        "rb"
+      ],
+      "note": "Enseigne spécialisée dans les jeux de cartes à collectionner, avec des boutiques en Belgique. Vérifie l'adresse et la gamme exacte du magasin le plus proche.",
+      "verify": true
+    },
+    {
+      "name": "Flashcards",
+      "kind": "boutique",
+      "region": "Flandre",
+      "city": "Hoogstraten (province d'Anvers)",
+      "domain": null,
+      "games": [
+        "pk"
+      ],
+      "note": "Boutique Pokémon de Hoogstraten ; la presse belge y signale de longues files lors de certaines sorties : prévois d'arriver tôt."
+    },
+    {
+      "name": "Retrogame Collector",
+      "kind": "boutique",
+      "region": "Flandre",
+      "city": "Affligem (Brabant flamand)",
+      "domain": null,
+      "games": [
+        "pk"
+      ],
+      "note": "Boutique spécialisée Pokémon à Affligem, en Brabant flamand."
+    },
+    {
+      "name": "Espritjeu",
+      "kind": "en ligne",
+      "region": "Livre en Belgique",
+      "city": null,
+      "domain": "espritjeu.com",
+      "url": "https://www.espritjeu.com",
+      "games": [
+        "pk",
+        "rb"
+      ],
+      "note": "Boutique française qui livre la Belgique : displays Riftbound Origines au catalogue, programme de fidélité."
+    }
+  ]
+}
