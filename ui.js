@@ -108,7 +108,7 @@ let shopsCache;
 export async function loadShops() {
   if (shopsCache) return shopsCache;
   try {
-    shopsCache = (await fetchJSON('data/shops.json', { retries: 0 })).shops || [];
+    shopsCache = (await fetchJSON('shops.json', { retries: 0 })).shops || [];
   } catch {
     shopsCache = [];
   }

@@ -77,7 +77,7 @@ async function route() {
 
 async function reload(manual) {
   try {
-    const meta = await fetchJSON('data/meta.json', { retries: 0, bust: true });
+    const meta = await fetchJSON('meta.json', { retries: 0, bust: true });
     const changed = !lastMeta || meta.updated !== lastMeta.updated;
     lastMeta = meta;
     if (changed || manual) {
@@ -98,6 +98,6 @@ setInterval(drawStatus, 30000);
 setInterval(() => reload(false), AUTO_REFRESH_MS);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) reload(false); });
 
-fetchJSON('data/meta.json', { retries: 0 }).then((m) => { lastMeta = m; }).catch(() => {});
+fetchJSON('meta.json', { retries: 0 }).then((m) => { lastMeta = m; }).catch(() => {});
 drawStatus();
 route();

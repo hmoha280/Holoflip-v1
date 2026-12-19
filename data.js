@@ -77,7 +77,7 @@ export async function loadCards(game, { force = false } = {}) {
   if (mem[game] && !force) return mem[game];
   let out = { cards: [], updated: null, source: 'none' };
   try {
-    const d = await fetchJSON(game === 'pk' ? 'data/pokemon-cards.json' : 'data/riftbound-cards.json', { retries: 0, bust: force });
+    const d = await fetchJSON(game === 'pk' ? 'pokemon-cards.json' : 'riftbound-cards.json', { retries: 0, bust: force });
     if (d && d.cards && d.cards.length) out = { cards: d.cards, updated: d.updated, source: 'static' };
   } catch {}
   if (out.source === 'none') {
@@ -120,7 +120,7 @@ export function clearMem() {
 export async function loadSets() {
   if (mem.sets) return mem.sets;
   try {
-    const d = await fetchJSON('data/sets/index.json', { retries: 0 });
+    const d = await fetchJSON('index.json', { retries: 0 });
     if (d.sets && d.sets.length) return (mem.sets = d.sets);
   } catch {}
   const sets = [];
@@ -149,7 +149,7 @@ export async function loadSetCards(set) {
   let cards = null;
   if (set.file) {
     try {
-      cards = (await fetchJSON('data/sets/' + set.file, { retries: 0 })).cards;
+      cards = (await fetchJSON(set.file, { retries: 0 })).cards;
     } catch {}
   }
   if (!cards || !cards.length) {

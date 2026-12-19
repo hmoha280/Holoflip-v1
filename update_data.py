@@ -27,9 +27,11 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(ROOT, "data")
-SETS_DIR = os.path.join(DATA, "sets")
+HERE = os.path.dirname(os.path.abspath(__file__))
+FLAT = os.path.exists(os.path.join(HERE, "index.html"))  # tous les fichiers à la racine
+ROOT = HERE if FLAT else os.path.dirname(HERE)
+DATA = ROOT if FLAT else os.path.join(ROOT, "data")
+SETS_DIR = DATA if FLAT else os.path.join(DATA, "sets")
 
 PK_API = "https://api.pokemontcg.io/v2"
 RB_API = "https://api.riftcodex.com"
